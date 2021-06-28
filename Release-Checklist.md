@@ -1,8 +1,7 @@
 * Set `cicada.__version__` to the correct release version number "X.Y.Z" in `cicada/__init__.py`, using semantic versioning.
 * Update `docs/release-notes.rst`.
-* Update `docs/features.rst`.
 * Run `python regression.py` to ensure all tests pass.
-* Run `python docs/build.py clean` followed by `python docs/build.py` to ensure all notebook-based documentation is up-to-date.
+* Run `make clean; make html` in the `docs` directory to ensure all documentation is up-to-date.
 * Update the classifiers and description in `setup.py`.
 * Commit the release changes with commit message "Cicada version X.Y.Z".
 * Push the release commit.
