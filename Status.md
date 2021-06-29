@@ -1,1 +1,1 @@
-[![Python package](https://github.com/cicada-mpc/cicada-mpc/actions/workflows/python-package.yml/badge.svg)](https://github.com/cicada-mpc/cicada-mpc/actions/workflows/python-package.yml)
+[![Regression tests](https://github.com/cicada-mpc/cicada-mpc/actions/workflows/regression-tests.yml/badge.svg)](https://github.com/cicada-mpc/cicada-mpc/actions/workflows/regression-tests.yml)
