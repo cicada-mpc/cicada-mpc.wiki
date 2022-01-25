@@ -1,1 +1,1 @@
-`$ release-checklist Cicada cicada-mpc/cicada-mpc cicada <rel-version> <next-version>`
+`$ release-checklist Cicada cicada-mpg cicada-mpc/cicada-mpc cicada <rel-version> <next-version>`
